@@ -8,7 +8,7 @@ The lab is designed to be continuously expanded with additional vulnerable machi
 
 ---
 
-## Objectives
+## Lab Objectives
 
 The primary objectives of this project are:
 
