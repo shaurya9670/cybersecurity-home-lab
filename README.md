@@ -37,16 +37,17 @@ The current lab consists of two virtual machines:
 ### Current Lab Architecture
 
 ```text
-Host Machine
+Host Machine (Windows 11)
 |
-VirtualBox
+VirtualBox (Hosted Hypervisor)
 |
 Isolated Lab Network
 |
 -------------------
 | |
-Kali Linux Metasploitable 2
-Attacker VM Target VM
+Kali Linux (Attacker VM) 
+|
+Metasploitable 2 (Target VM)
 | |
 -------------------
 |
@@ -57,7 +58,7 @@ Enumeration / Vulnerability
 Assessment / Penetration Testing
 ```
 
-*Note: Both virtual machines should communicate through an appropriately isolated virtual network. Vulnerable targets should not be exposed to public networks.*
+*Note: Both virtual machines are communicating through an appropriately isolated virtual network. Vulnerable targets are not exposed to public networks.*
 
 ---
 
@@ -112,25 +113,6 @@ It provides a controlled environment for understanding common security vulnerabi
 
 ---
 
-## Practical Exercises
-
-This section documents the practical activities performed within the lab.
-
-| No. | Exercise | Status |
-|---|---|---|
-| 01 | Virtual lab environment setup | Completed |
-| 02 | Virtual machine network configuration | To be documented |
-| 03 | Network reconnaissance | Planned |
-| 04 | Port scanning using Nmap | Planned |
-| 05 | Service and version enumeration | Planned |
-| 06 | Vulnerability identification | Planned |
-| 07 | Vulnerability assessment using Metasploit | Planned |
-| 08 | Network traffic analysis using Wireshark | Planned |
-| 09 | Web application security testing | Planned |
-
-*Update the status of each exercise as you complete and document it.*
-
----
 
 ## Documentation and Reports
 
