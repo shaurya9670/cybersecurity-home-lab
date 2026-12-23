@@ -63,6 +63,8 @@ After installation:
 
 Successful installation prepares the host system for deploying the virtual machines required for the cybersecurity lab.
 
+![VirtualBox Installed](Screenshots/virtualbox-installed.png)
+
 ## 6. Initial VirtualBox Configuration
 
 Before creating virtual machines, the following configurations should be considered:
