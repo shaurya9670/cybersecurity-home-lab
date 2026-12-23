@@ -246,6 +246,8 @@ ifconfig
 
 This displays the network interface configuration and assigned IP address.
 
+![Metasploitable2 IP Address](Screenshots/metasploitable2-ip-address.png)
+
 ### C. Test Connectivity Using Ping
 
 From Kali Linux, execute:
@@ -255,6 +257,8 @@ ping <Metasploitable-IP>
 ```
 
 Replace `<Metasploitable-IP>` with the actual IP address assigned to Metasploitable 2.
+
+![Ping Successful](Screenshots/ping-success.png)
 
 A successful ping response indicates that the two virtual machines can communicate over the configured network.
 
