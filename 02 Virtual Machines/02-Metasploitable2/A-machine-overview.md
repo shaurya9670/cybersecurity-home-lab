@@ -103,15 +103,15 @@ The following screenshots document the Metasploitable 2 virtual machine setup an
 
 ### Metasploitable 2 Virtual Machine in VirtualBox
 
-![Metasploitable 2 VirtualBox](Screenshots/metasploitable-vm.png)
+![Metasploitable 2 VirtualBox](Screenshots3/metasploitable-vm.png)
 
 ### Metasploitable 2 Login Screen
 
-![Metasploitable 2 Login](Screenshots/metasploitable-login.png)
+![Metasploitable 2 Login](Screenshots3/metasploitable-login.png)
 
 ### Metasploitable 2 Terminal
 
-![Metasploitable 2 Terminal](Screenshots/metasploitable-terminal.png)
+![Metasploitable 2 Terminal](Screenshots3/metasploitable-terminal.png)
 
 ## 9. Security Considerations
 
