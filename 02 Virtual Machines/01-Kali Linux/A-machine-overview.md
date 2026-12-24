@@ -67,7 +67,7 @@ All testing activities are performed within the isolated home lab environment.
 
 The following screenshots document the Kali Linux virtual machine setup and configuration.
 
-![Virtual Machine Settings](Screenshots2/machine-setting.png)
+![Virtual Machine Settings](Screenshots2/virtual-machine-setting.png)
 
 ![System Information](Screenshots2/system-information.png)
 
