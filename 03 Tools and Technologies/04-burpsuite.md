@@ -35,6 +35,8 @@ These applications can be accessed from the browser in Kali Linux using the IP a
 
 The main landing page displays links to different applications and services.
 
+![Metasploitable2 Web Application](Screenshots4/metasploitable2-web-app.png)
+
 ### 3.1 DVWA (Damn Vulnerable Web Application)
 
 DVWA is an intentionally vulnerable PHP-based web application designed for practicing common web security vulnerabilities.
