@@ -10,7 +10,7 @@ Wireshark provides detailed information about network packets, including source 
 
 In this cybersecurity home lab, Wireshark is used on the Kali Linux virtual machine to capture and analyze network traffic exchanged between Kali Linux and the intentionally vulnerable Metasploitable 2 virtual machine.
 
-![Wireshark Reference Image](Screenshots4/wireshark-pac.png)
+![Wireshark](Screenshots4/wireshark-pac.png)
 
 ## 2. Purpose of Wireshark in the Home Lab
 
