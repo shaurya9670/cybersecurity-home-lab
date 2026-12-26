@@ -1,5 +1,3 @@
-# Wireshark (Network Protocol Analyzer)
-
 ## 1. Introduction
 
 Wireshark is an open-source network protocol analyzer used to capture, monitor, and analyze network traffic in real time. It allows users to inspect individual network packets and understand how data is communicated between different devices over a network.
