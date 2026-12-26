@@ -10,7 +10,7 @@ Metasploit is widely used by penetration testers and security researchers to und
 
 In this cybersecurity home lab, Metasploit Framework is used from the Kali Linux virtual machine to perform controlled penetration-testing activities against the intentionally vulnerable Metasploitable 2 virtual machine.
 
-![Metasploit Reference Image](Screenhots4/metasploit-framework.png)
+![Metasploit](Screenhots4/metasploit-framework.png)
 
 ## 2. Purpose of Metasploit in the Home Lab
 
