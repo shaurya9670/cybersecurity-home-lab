@@ -58,8 +58,6 @@ Successful responses indicate that the target is reachable through the network.
 - Packet loss percentage.
 - Round-trip response time.
 
-**Screenshot:**
-
 ![Target Connectivity Test](Screenshots5/kali-ping.png)
 
 ### 4.2 Discovering Active Hosts Using Nmap
@@ -123,8 +121,6 @@ It helps confirm the presence of Metasploitable 2 within the lab network.
 - Target IP address.
 - MAC address, if available.
 - Network interface or vendor information, if detected.
-
-**Screenshot:**
 
 ![Specific Target Discovery](Screenshots5/nmap-specific-host-scan.png)
 
