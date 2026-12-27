@@ -110,7 +110,7 @@ It helps identify the connected network, available routes, and the default gatew
 - Network interface used for communication.
 - Routing destination.
 
-![Kali Linux Routing Information](Screenshots/kali-route.png)
+![Kali Linux Routing Information](Screenshots5/kali-route.png)
 
 ### 4.4 Examining the ARP Neighbour Table
 
