@@ -160,8 +160,8 @@ Record the results of the different discovery techniques:
 
 | Discovery Method | Result |
 |---|---|
-| ICMP Ping | ----192.168.56.101 ping statistics----  |
-            | 21 packets transmitted, 21 received, 0% |
+| ICMP Ping | -----192.168.56.101 ping statistics-----  |
+            | -21 packets transmitted, 21 received, 0%- |
             |   loss, time 20630ms                    |
             | rtt min/avg/max/mdev = 0.878/4.165/8.887|
             |  /2.228ms                               |
