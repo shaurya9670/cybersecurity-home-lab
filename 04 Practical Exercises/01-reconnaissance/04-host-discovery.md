@@ -166,7 +166,7 @@ Record the results of the different discovery techniques:
             | rtt min/avg/max/mdev = 0.878/4.165/8.887|
             |  /2.228ms                               |
 | Nmap Network Discovery | 1 Host is up |<br>
-| Specific Target Discovery | Host-192.168.56.101,   | 
+| Specific Target Discovery | Host-192.168.56.101    | <br>
                             | Hostname-metasploitable|
 
 ## 7. Result
