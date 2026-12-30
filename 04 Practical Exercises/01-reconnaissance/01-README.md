@@ -21,7 +21,6 @@ The main objectives of the reconnaissance phase are:
 - Identify open ports and their associated protocols.
 - Detect running services and their versions.
 - Identify the operating system of the target machine.
-- Discover web servers and available web applications hosted by Metasploitable 2.
 - Gather information required for further vulnerability assessment.
 
 ## 3. Types of Reconnaissance
@@ -78,9 +77,6 @@ The following tools and commands are used throughout this phase:
 | ip route | Examining routing information |
 | ifconfig | Identifying network configuration |
 | ping | Checking network connectivity |
-| ip neigh | Viewing neighbour and ARP information |
-| Curl | Examining HTTP responses and headers |
-| Web Browser | Exploring available web applications |
 
 ## 6. Practical Exercises
 
@@ -110,10 +106,6 @@ Identifying services running on open ports and determining their software versio
 
 Using OS fingerprinting techniques to identify the operating system running on the target machine.
 
-### 6.7 Web Application Discovery
-
-Exploring the web server hosted by Metasploitable 2 and identifying its intentionally vulnerable web applications, such as DVWA, Mutillidae, and phpMyAdmin.
-
 ## 7. Expected Outcomes
 
 After completing the reconnaissance phase, the following information will be collected:
@@ -124,8 +116,7 @@ After completing the reconnaissance phase, the following information will be col
 - Open ports and associated protocols.
 - Running services and their versions.
 - Operating system identification results.
-- Web server information and available web applications.
-
+  
 The collected information will provide a better understanding of the target machine and help determine areas that require further security assessment.
 
 ## 8. Scope and Limitations
