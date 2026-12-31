@@ -93,7 +93,7 @@ The following results were obtained during the Nmap service and version detectio
 | 8009/tcp | open | AJP13 | Apache Jserv (Protocol v1.3) |
 | 8180/tcp | open | HTTP | Apache Tomcat/Coyote JSP engine 1.1 |
 
-![Service Version Detection](Screenshots5/service-version.png)
+![Service Version Detection](Screenshots6/service-version.png)
 
 ## 6. Understanding Nmap Scan Results
 
